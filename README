@@ -1,0 +1,19 @@
+# ♻️ EcoTri
+
+Application de classification de déchets par Deep Learning (MobileNetV2) comparant modèles figés et ré-entraînés via une interface Streamlit.
+
+# justifications mathématique
+Cf fichier Processus.txt
+
+## 🚀 Installation et Lancement
+
+**1. Cloner le projet**
+```bash
+git clone [https://github.com/VOTRE_USER/NOM_DU_REPO.git](https://github.com/VOTRE_USER/NOM_DU_REPO.git)
+cd Projet_EcoTri
+
+**2. Installer les dépendances**
+pip install -r requirements.txt
+
+**3. Lancer l"'"application**
+streamlit run app.py

@@ -1,0 +1,13 @@
+Dans ce projet, nous avons mis en œuvre une classification automatisée de déchets sur
+le dataset TrashNet en exploitant l'architecture MobileNetV2 via deux stratégies de 
+Transfer Learning : l'extraction de caractéristiques (poids figés)
+et le Fine-Tuning (ré-entraînement partiel). Nos expérimentations ont montré que 
+si le modèle figé atteint rapidement une précision satisfaisante grâce aux 
+connaissances acquises sur ImageNet, l'étape de Fine-Tuning n'a pas permis 
+d'amélioration significative des performances. Ce phénomène s'explique par 
+la taille restreinte du jeu de données (~2500 images), qui entraîne un sur-
+apprentissage (overfitting) rapide lorsque l'on augmente la complexité du modèle.
+Nous avons par conséquent implémenté une stratégie d'EarlyStopping (arrêt précoce)
+pour conserver les meilleurs poids avant dégradation, concluant que pour ce 
+cas d'usage spécifique, l'approche simplifiée reste la plus efficiente en termes 
+de coût/performance.
